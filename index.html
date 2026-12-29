@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SIP PROPERTIES LIMITED</title>
+
+<style>
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: #f4faff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* STICKY HEADER */
+.header {
+    background: skyblue;
+    min-height: 85px;
+    padding: 12px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.logo h2 {
+    color: maroon;
+    font-size: 25px;
+}
+
+.logo span {
+    color: #fff;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: maroon;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* BANNER */
+.banner {
+    min-height: 500px;
+    background:
+    linear-gradient(rgba(128,0,0,0.55),
+    rgba(0,0,0,0.55)),
+    url("images/bank house.png") center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.banner h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: maroon;
+    color: white;
+    padding: 13px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: skyblue;
+    color: maroon;
+}
+
+/* SECTION */
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    color: maroon;
+    font-size: 30px;
+}
+
+.section-title p {
+    color: #666;
+}
+
+/* ABOUT */
+.about {
+    background: white;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* LOCATION */
+.location {
+    background: maroon;
+    color: white;
+    text-align: center;
+}
+
+.location h2 {
+    color: skyblue;
+    margin-bottom: 15px;
+}
+
+/* PROPERTIES */
+.property-container {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.property-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.property-card:hover {
+    transform: translateY(-6px);
+}
+
+.property-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.property-info {
+    padding: 20px;
+}
+
+.property-info h3 {
+    color: maroon;
+    margin-bottom: 10px;
+}
+
+.property-info a {
+    display: inline-block;
+    margin-top: 12px;
+    color: maroon;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* CONTACT */
+.contact {
+    background: white;
+    text-align: center;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: skyblue;
+    color: maroon;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 13px 20px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    z-index: 999;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    .banner p {
+        font-size: 16px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="logo">
+        <h2>SIP PROPERTIES</h2>
+        <span>LIMITED</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#properties">Properties</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+</header>
+
+<!-- BANNER -->
+<div class="banner" id="home">
+
+    <div>
+        <h1>Welcome to SIP Properties Limited</h1>
+
+        <p>
+            Your Trusted Property Destination in Nairobi, Kenya.
+        </p>
+
+        <a href="#properties" class="btn">
+            Explore Our Properties
+        </a>
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="section-title">
+        <h2>About SIP Properties Limited</h2>
+        <p>Discover our property opportunities</p>
+    </div>
+
+    <div class="about-content">
+
+        <p>
+            Welcome to SIP Properties Limited.
+            We welcome you to explore our property
+            opportunities at Bank House, 6th Floor,
+            Moi Avenue, next to Nairobi Sports House.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+
+    <h2>Visit Us Today</h2>
+
+    <p>Bank House, 6th Floor</p>
+    <p>Moi Avenue, Next to Nairobi Sports House</p>
+    <p>Nairobi, Kenya</p>
+
+</section>
+
+<!-- PROPERTIES -->
+<section id="properties">
+
+    <div class="section-title">
+        <h2>Our Properties</h2>
+        <p>Explore our available properties</p>
+    </div>
+
+    <div class="property-container">
+
+        <div class="property-card">
+
+            <img src="images/office.png"
+                 alt="Property One">
+
+            <div class="property-info">
+
+                <h3>shop|offices</h3>
+
+                <p>
+                    <p style="color: red;">
+                        shops or offices @ksh 25000 per month & deposit of two months
+                    </p>
+                    Contact us for more information
+                    about this property.
+                </p>
+
+                <a href="#contact">Make an Enquiry →</a>
+
+            </div>
+
+        </div>
+
+        <div class="property-card">
+
+            <img src="images/property2.jpg"
+                 alt="Property Two">
+
+            <div class="property-info">
+
+                <h3>Shops|offices</h3>
+                 <p style="color: maroon;">
+                        shops or offices @ksh 25000 per month & deposit of two months
+                    </p>
+
+                <p>
+                    Contact us for more information
+                    about this property.
+                </p>
+
+                <a href="#contact">Make an Enquiry →</a>
+
+            </div>
+
+        </div>
+
+        <div class="property-card">
+
+            <img src="images/property3.jpg"
+                 alt="Property Three">
+
+            <div class="property-info">
+
+                <h3>Shops|Offices</h3>
+                 <p style="color: skyblue;">
+                        shops or offices @ksh 25000 per month & deposit of two months
+                    </p>
+
+                <p>
+                    Contact us for more information
+                    about this property.
+                </p>
+
+                <a href="#contact">Make an Enquiry →</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>We look forward to serving you.</p>
+    </div>
+
+    <p><strong>SIP PROPERTIES LIMITED</strong></p>
+
+    <p>
+        Bank House, 6th Floor, Moi Avenue,
+        Next to Nairobi Sports House.
+    </p>
+
+    <p>Nairobi, Kenya</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>SIP PROPERTIES LIMITED</h3>
+
+    <p>
+        Bank House, 6th Floor, Moi Avenue,
+        Next to Nairobi Sports House.
+    </p>
+
+    <p>Nairobi, Kenya</p>
+
+    <p>
+        &copy; 2026 SIP PROPERTIES LIMITED.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/2547XXXXXXXX"
+   class="whatsapp"
+   target="_blank">
+
+    WhatsApp Us
+
+</a>
+
+</body>
+</html>
