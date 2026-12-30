@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>SIP PROPERTIES LIMITED</title>
+<title>SIP PROPERTIES LIMITED | Nairobi Kenya</title>
 
 <style>
 
@@ -28,7 +28,7 @@ body {
     line-height: 1.6;
 }
 
-/* STICKY HEADER */
+/* HEADER */
 .header {
     background: skyblue;
     min-height: 85px;
@@ -48,7 +48,7 @@ body {
 }
 
 .logo span {
-    color: #fff;
+    color: white;
     font-size: 13px;
     letter-spacing: 4px;
 }
@@ -72,6 +72,7 @@ nav a:hover {
 /* BANNER */
 .banner {
     min-height: 500px;
+
     background:
     linear-gradient(rgba(128,0,0,0.55),
     rgba(0,0,0,0.55)),
@@ -110,7 +111,7 @@ nav a:hover {
     color: maroon;
 }
 
-/* SECTION */
+/* SECTIONS */
 section {
     padding: 65px 8%;
 }
@@ -155,8 +156,7 @@ section {
 /* PROPERTIES */
 .property-container {
     display: grid;
-    grid-template-columns:
-    repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 25px;
 }
 
@@ -187,12 +187,25 @@ section {
     margin-bottom: 10px;
 }
 
+.price {
+    color: maroon;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
 .property-info a {
     display: inline-block;
     margin-top: 12px;
-    color: maroon;
+    color: white;
+    background: #25d366;
+    padding: 10px 15px;
+    border-radius: 5px;
     font-weight: bold;
     text-decoration: none;
+}
+
+.property-info a:hover {
+    background: #128c7e;
 }
 
 /* CONTACT */
@@ -217,7 +230,7 @@ footer h3 {
     margin-bottom: 10px;
 }
 
-/* WHATSAPP */
+/* WHATSAPP FLOATING BUTTON */
 .whatsapp {
     position: fixed;
     bottom: 20px;
@@ -229,6 +242,11 @@ footer h3 {
     border-radius: 30px;
     font-weight: bold;
     z-index: 999;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.whatsapp:hover {
+    background: #128c7e;
 }
 
 /* MOBILE */
@@ -258,9 +276,14 @@ footer h3 {
         font-size: 16px;
     }
 
+    section {
+        padding: 45px 5%;
+    }
+
 }
 
 </style>
+
 </head>
 
 <body>
@@ -283,10 +306,12 @@ footer h3 {
 
 </header>
 
+
 <!-- BANNER -->
 <div class="banner" id="home">
 
     <div>
+
         <h1>Welcome to SIP Properties Limited</h1>
 
         <p>
@@ -296,16 +321,21 @@ footer h3 {
         <a href="#properties" class="btn">
             Explore Our Properties
         </a>
+
     </div>
 
 </div>
+
 
 <!-- ABOUT -->
 <section class="about" id="about">
 
     <div class="section-title">
+
         <h2>About SIP Properties Limited</h2>
+
         <p>Discover our property opportunities</p>
+
     </div>
 
     <div class="about-content">
@@ -321,106 +351,158 @@ footer h3 {
 
 </section>
 
+
 <!-- LOCATION -->
 <section class="location" id="location">
 
     <h2>Visit Us Today</h2>
 
     <p>Bank House, 6th Floor</p>
+
     <p>Moi Avenue, Next to Nairobi Sports House</p>
+
     <p>Nairobi, Kenya</p>
 
 </section>
+
 
 <!-- PROPERTIES -->
 <section id="properties">
 
     <div class="section-title">
+
         <h2>Our Properties</h2>
+
         <p>Explore our available properties</p>
+
     </div>
+
 
     <div class="property-container">
 
+
+        <!-- PROPERTY ONE -->
         <div class="property-card">
 
             <img src="images/office.png"
-                 alt="Property One">
+                 alt="Shops and offices">
 
             <div class="property-info">
 
-                <h3>shop|offices</h3>
+                <h3>Shops | Offices</h3>
+
+                <p class="price">
+                    KSh 25,000 per month
+                </p>
 
                 <p>
-                    <p style="color: red;">
-                        shops or offices @ksh 25000 per month & deposit of two months
-                    </p>
+                    Deposit: Two months' rent.
+                </p>
+
+                <p>
                     Contact us for more information
                     about this property.
                 </p>
 
-                <a href="#contact">Make an Enquiry →</a>
+                <a href="https://wa.me/254723297125?text=Hello%20SIP%20Properties%20Limited.%20I%20am%20interested%20in%20your%20shops%20or%20offices%20at%20KSh%2025%2C000%20per%20month.%20Kindly%20share%20more%20information."
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Enquire on WhatsApp
+
+                </a>
 
             </div>
 
         </div>
 
+
+        <!-- PROPERTY TWO -->
         <div class="property-card">
 
             <img src="images/sip 2.jpg"
-                 alt="Property Two">
+                 alt="Available shops and offices">
 
             <div class="property-info">
 
-                <h3>Shops|offices</h3>
-                 <p style="color: maroon;">
-                        shops or offices @ksh 25000 per month & deposit of two months
-                    </p>
+                <h3>Shops | Offices</h3>
+
+                <p class="price">
+                    KSh 25,000 per month
+                </p>
+
+                <p>
+                    Deposit: Two months' rent.
+                </p>
 
                 <p>
                     Contact us for more information
                     about this property.
                 </p>
 
-                <a href="#contact">Make an Enquiry →</a>
+                <a href="https://wa.me/254723297125?text=Hello%20SIP%20Properties%20Limited.%20I%20would%20like%20to%20enquire%20about%20the%20shops%20or%20offices%20shown%20on%20your%20website.%20Please%20share%20more%20details."
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Enquire on WhatsApp
+
+                </a>
 
             </div>
 
         </div>
 
+
+        <!-- PROPERTY THREE -->
         <div class="property-card">
 
             <img src="images/sip 3.jpg"
-                 alt="Property Three">
+                 alt="Shops and office space">
 
             <div class="property-info">
 
-                <h3>Shops|Offices</h3>
-                 <p style="color: skyblue;">
-                        shops or offices @ksh 25000 per month & deposit of two months
-                    </p>
+                <h3>Shops | Offices</h3>
+
+                <p class="price">
+                    KSh 25,000 per month
+                </p>
+
+                <p>
+                    Deposit: Two months' rent.
+                </p>
 
                 <p>
                     Contact us for more information
                     about this property.
                 </p>
 
-                <a href="#contact">Make an Enquiry →</a>
+                <a href="https://wa.me/254723297125?text=Hello%20SIP%20Properties%20Limited.%20I%20am%20interested%20in%20viewing%20your%20available%20property.%20Kindly%20provide%20more%20information."
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Enquire on WhatsApp
+
+                </a>
 
             </div>
 
         </div>
+
 
     </div>
 
 </section>
 
+
 <!-- CONTACT -->
 <section class="contact" id="contact">
 
     <div class="section-title">
+
         <h2>Contact Us</h2>
+
         <p>We look forward to serving you.</p>
+
     </div>
 
     <p><strong>SIP PROPERTIES LIMITED</strong></p>
@@ -432,7 +514,21 @@ footer h3 {
 
     <p>Nairobi, Kenya</p>
 
+    <p>
+        WhatsApp: +254 723 297 125
+    </p>
+
+    <a href="https://wa.me/254723297125?text=Hello%20SIP%20Properties%20Limited.%20I%20would%20like%20to%20make%20an%20enquiry."
+       class="btn"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        Chat With Us on WhatsApp
+
+    </a>
+
 </section>
+
 
 <!-- FOOTER -->
 <footer>
@@ -453,14 +549,17 @@ footer h3 {
 
 </footer>
 
-<!-- WHATSAPP -->
-<a href="https://wa.me/2547XXXXXXXX"
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/254723297125?text=Hello%20SIP%20Properties%20Limited.%20I%20visited%20your%20website%20and%20would%20like%20to%20make%20an%20enquiry%20about%20your%20properties."
    class="whatsapp"
-   target="_blank">
+   target="_blank"
+   rel="noopener noreferrer">
 
     WhatsApp Us
 
 </a>
+
 
 </body>
 </html>
